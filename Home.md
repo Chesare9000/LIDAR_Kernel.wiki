@@ -1,1 +1,1 @@
-Implementation of the LIDAR in ROS using HACTOR SLAM for Odometey without additional sensors
+Implementation of the LIDAR in ROS using HECTOR SLAM for Odometey without additional sensors
